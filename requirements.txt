@@ -1,0 +1,8 @@
+a2a-sdk
+langchain
+langchain-openai
+python-dotenv
+pandas
+openai
+uvicorn
+starlette
